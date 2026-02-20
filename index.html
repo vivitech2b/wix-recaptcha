@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vérification LinuxEdu</title>
+    <script src="https://www.google.com/recaptcha/api.js" async defer></script>
+    <style>
+        body {
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f2f5;
+            font-family: 'Segoe UI', sans-serif;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        h1 { color: #1c1e21; font-size: 22px; margin-bottom: 10px; }
+        p { color: #606770; margin-bottom: 25px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sécurité LinuxEdu</h1>
+        <p>Veuillez cocher la case pour continuer.</p>
+
+        <div class="g-recaptcha" 
+             data-sitekey="6LdKYHIsAAAAANEepOtj7ySI9I0jYcmaeRqTr_hx" 
+             data-callback="onSuccess"></div>
+    </div>
+
+    <script>
+        function onSuccess() {
+            // Redirection immédiate dès que la case est cochée
+            window.location.replace("https://victorrb383.wixsite.com/linuxedu/accueil");
+        }
+    </script>
+
+</body>
+</html>
